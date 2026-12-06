@@ -1,0 +1,90 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-flr45ljx\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-qlrxav9j\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ozfs59s4\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-d9fr82og\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-rc1v2vsm\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-b425rigq\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-rxex2_le\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #8 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-mni1ovjw\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #9 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-oq7rdvxa\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #10 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-eca9yxir\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #11 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-z07d80ep\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #12 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-9i2hgvhw\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #13 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-fkwm7svj\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #14 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-5xn9sadh\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #15 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-n3vortba\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #16 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-amlucv4f\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #17 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-doihb__x\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #18 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-qgk5kkz6\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
