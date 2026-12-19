@@ -1,0 +1,6 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-y6ip_sfm\main.py", line 2, in <module>
+    m=input().split()
+      ~~~~~^^
+EOFError: EOF when reading a line

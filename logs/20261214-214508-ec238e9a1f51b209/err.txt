@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-d3f0jraj\main.py", line 15, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-d3f0jraj\main.py", line 6, in process_scores
+    dem+=data[i][2]
+         ~~~~~~~^^^
+IndexError: tuple index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-43lliduv\main.py", line 15, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-43lliduv\main.py", line 6, in process_scores
+    dem+=data[i][2]
+         ~~~~~~~^^^
+IndexError: tuple index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-7qc0w_qv\main.py", line 15, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-7qc0w_qv\main.py", line 7, in process_scores
+    tb=dem/len(data)
+       ~~~^~~~~~~~~~
+ZeroDivisionError: division by zero
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-iopldpcf\main.py", line 15, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-iopldpcf\main.py", line 6, in process_scores
+    dem+=data[i][2]
+         ~~~~~~~^^^
+IndexError: tuple index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-a_vssh74\main.py", line 15, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-a_vssh74\main.py", line 6, in process_scores
+    dem+=data[i][2]
+         ~~~~~~~^^^
+IndexError: tuple index out of range

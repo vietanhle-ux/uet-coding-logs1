@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-veahnqxe\main.py", line 20, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-veahnqxe\main.py", line 16, in process_scores
+    return(tup.sort())
+           ^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'sort'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-2mt80u5b\main.py", line 20, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-2mt80u5b\main.py", line 16, in process_scores
+    return(tup.sort())
+           ^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'sort'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-fcc3rg8_\main.py", line 20, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-fcc3rg8_\main.py", line 16, in process_scores
+    return(tup.sort())
+           ^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'sort'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-dv0v_gly\main.py", line 20, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-dv0v_gly\main.py", line 16, in process_scores
+    return(tup.sort())
+           ^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'sort'

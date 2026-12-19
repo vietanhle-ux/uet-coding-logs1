@@ -1,0 +1,55 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-z2vx2ufj\main.py", line 4, in <module>
+    haha=int(input().split())
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-z9tr58c7\main.py", line 4, in <module>
+    haha=int(input().split())
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-_tk14uf5\main.py", line 4, in <module>
+    haha=int(input().split())
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-psu30qjp\main.py", line 4, in <module>
+    haha=int(input().split())
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-xciazjqa\main.py", line 4, in <module>
+    haha=int(input().split())
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-cz38828n\main.py", line 4, in <module>
+    haha=int(input().split())
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-u07uljez\main.py", line 4, in <module>
+    haha=int(input().split())
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-9hp8nd9d\main.py", line 4, in <module>
+    haha=int(input().split())
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-3anycq_u\main.py", line 4, in <module>
+    haha=int(input().split())
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-badqdlpk\main.py", line 4, in <module>
+    haha=int(input().split())
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-b9lp4xj9\main.py", line 4, in <module>
+    haha=int(input().split())
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-heepdkgw\main.py", line 21
+    print(str(process_scores(data)).replace('',"")
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-9bwqufgh\main.py", line 21
+    print(str(process_scores(data)).replace('',"")
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-7m5xk8t4\main.py", line 21
+    print(str(process_scores(data)).replace('',"")
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-jbgl2kix\main.py", line 21
+    print(str(process_scores(data)).replace('',"")
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-_yns2hf3\main.py", line 21
+    print(str(process_scores(data)).replace('',"")
+         ^
+SyntaxError: '(' was never closed

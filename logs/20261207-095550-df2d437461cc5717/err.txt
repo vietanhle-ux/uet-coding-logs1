@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-4kttslst\main.py", line 4, in <module>
+    k,v==ỉntem.split(':')
+    ^
+NameError: name 'k' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-zm9_6snx\main.py", line 4, in <module>
+    k,v==ỉntem.split(':')
+    ^
+NameError: name 'k' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-s9rx5m7d\main.py", line 4, in <module>
+    k,v==ỉntem.split(':')
+    ^
+NameError: name 'k' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-cxu_wu4c\main.py", line 4, in <module>
+    k,v==ỉntem.split(':')
+    ^
+NameError: name 'k' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-wbifk19g\main.py", line 4, in <module>
+    k,v==ỉntem.split(':')
+    ^
+NameError: name 'k' is not defined

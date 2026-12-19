@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ufy3xw9c\main.py", line 8
+    list.append(n[i],n[k])
+    ^^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-600ehi0t\main.py", line 8
+    list.append(n[i],n[k])
+    ^^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-zwwvbz3k\main.py", line 8
+    list.append(n[i],n[k])
+    ^^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-v0ok8m6m\main.py", line 8
+    list.append(n[i],n[k])
+    ^^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-soaf88f_\main.py", line 8
+    list.append(n[i],n[k])
+    ^^^^
+IndentationError: expected an indented block after 'if' statement on line 7

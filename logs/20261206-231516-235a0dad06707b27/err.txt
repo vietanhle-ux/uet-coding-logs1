@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-byqprb4q\main.py", line 4, in <module>
+    for k in list(number[so+1::]):
+                  ~~~~~~^^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-bu7i3vlr\main.py", line 4, in <module>
+    for k in list(number[so+1::]):
+                  ~~~~~~^^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-1yqxlry7\main.py", line 4, in <module>
+    for k in list(number[so+1::]):
+                  ~~~~~~^^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-moxd_9rd\main.py", line 4, in <module>
+    for k in list(number[so+1::]):
+                  ~~~~~~^^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-nj0nve_0\main.py", line 4, in <module>
+    for k in list(number[so+1::]):
+                  ~~~~~~^^^^^^^^
+TypeError: 'map' object is not subscriptable

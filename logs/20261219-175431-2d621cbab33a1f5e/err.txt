@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-4jag6y81\main.py", line 1, in <module>
+    a,b,c,d=map(int,input().split('/n'))
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 1)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ieoxcmy3\main.py", line 1, in <module>
+    a,b,c,d=map(int,input().split('/n'))
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 1)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-yvy0xyk0\main.py", line 1, in <module>
+    a,b,c,d=map(int,input().split('/n'))
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 1)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-6mvpm_sf\main.py", line 1, in <module>
+    a,b,c,d=map(int,input().split('/n'))
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-jtzb97ws\main.py", line 1, in <module>
+    a,b,c,d=map(int,input().split('/n'))
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 1)

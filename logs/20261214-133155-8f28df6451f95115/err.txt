@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-0do6plwp\main.py", line 11
+    esle:
+    ^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-fsbor6em\main.py", line 11
+    esle:
+    ^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-nreyrp_g\main.py", line 11
+    esle:
+    ^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-c4hqn4xa\main.py", line 11
+    esle:
+    ^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-z5vsdmg4\main.py", line 11
+    esle:
+    ^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?

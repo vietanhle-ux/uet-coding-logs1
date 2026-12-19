@@ -1,0 +1,6 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-kocv29mb\main.py", line 8, in <module>
+    print(f2)
+          ^^
+NameError: name 'f2' is not defined. Did you mean: 'f0'?

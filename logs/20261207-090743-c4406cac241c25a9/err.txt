@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-rrxynb0g\main.py", line 8, in <module>
+    list.append(n[i],n[k])
+    ~~~~~~~~~~~^^^^^^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-r2pcbq3a\main.py", line 8, in <module>
+    list.append(n[i],n[k])
+    ~~~~~~~~~~~^^^^^^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-9fbv1fsn\main.py", line 8, in <module>
+    list.append(n[i],n[k])
+    ~~~~~~~~~~~^^^^^^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-dzxruzby\main.py", line 8, in <module>
+    list.append(n[i],n[k])
+    ~~~~~~~~~~~^^^^^^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-c52enily\main.py", line 7, in <module>
+    if n[i]+n[k]==so:
+            ~^^^
+IndexError: list index out of range

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-whvy2ohw\main.py", line 1
+    key,value=map(input().split(:))
+                                ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-co6182gm\main.py", line 1
+    key,value=map(input().split(:))
+                                ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-tmzxfa4o\main.py", line 1
+    key,value=map(input().split(:))
+                                ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-emgle2uj\main.py", line 1
+    key,value=map(input().split(:))
+                                ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-66ft6ss4\main.py", line 1
+    key,value=map(input().split(:))
+                                ^
+SyntaxError: invalid syntax

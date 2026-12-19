@@ -1,0 +1,55 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-edx2yihe\main.py", line 3
+    c=list(map(int,input(),split())
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-awd7fvf4\main.py", line 3
+    c=list(map(int,input(),split())
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-abugy_37\main.py", line 3
+    c=list(map(int,input(),split())
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-46r4x81d\main.py", line 3
+    c=list(map(int,input(),split())
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-q0j1r2pu\main.py", line 3
+    c=list(map(int,input(),split())
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-d_lxnngt\main.py", line 3
+    c=list(map(int,input(),split())
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-eohzfvnm\main.py", line 3
+    c=list(map(int,input(),split())
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #8 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-j45bhllj\main.py", line 3
+    c=list(map(int,input(),split())
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #9 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-o13w0mtb\main.py", line 3
+    c=list(map(int,input(),split())
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #10 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-kfzn4xh0\main.py", line 3
+    c=list(map(int,input(),split())
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #11 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-i48bnf5x\main.py", line 3
+    c=list(map(int,input(),split())
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

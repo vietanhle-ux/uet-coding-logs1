@@ -1,0 +1,55 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-758ltj5_\main.py", line 6
+    list.append(min(c[i:i+b:1])
+               ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ozmysebr\main.py", line 6
+    list.append(min(c[i:i+b:1])
+               ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-h3_go9l9\main.py", line 6
+    list.append(min(c[i:i+b:1])
+               ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ud2isun1\main.py", line 6
+    list.append(min(c[i:i+b:1])
+               ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-qq08azb9\main.py", line 6
+    list.append(min(c[i:i+b:1])
+               ^
+SyntaxError: '(' was never closed
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-nmeqidak\main.py", line 6
+    list.append(min(c[i:i+b:1])
+               ^
+SyntaxError: '(' was never closed
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-qc63vx29\main.py", line 6
+    list.append(min(c[i:i+b:1])
+               ^
+SyntaxError: '(' was never closed
+=== #8 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-kxa0_63i\main.py", line 6
+    list.append(min(c[i:i+b:1])
+               ^
+SyntaxError: '(' was never closed
+=== #9 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-jdp7g2zx\main.py", line 6
+    list.append(min(c[i:i+b:1])
+               ^
+SyntaxError: '(' was never closed
+=== #10 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-nodl8g31\main.py", line 6
+    list.append(min(c[i:i+b:1])
+               ^
+SyntaxError: '(' was never closed
+=== #11 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-2l_ovptr\main.py", line 6
+    list.append(min(c[i:i+b:1])
+               ^
+SyntaxError: '(' was never closed

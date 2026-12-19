@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-3pa_ba0n\main.py", line 1
+    n=map(int,input().split()
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-u62xw4u7\main.py", line 1
+    n=map(int,input().split()
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-b3qhyi5o\main.py", line 1
+    n=map(int,input().split()
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-i5j95zbc\main.py", line 1
+    n=map(int,input().split()
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-d_akx70m\main.py", line 1
+    n=map(int,input().split()
+         ^
+SyntaxError: '(' was never closed

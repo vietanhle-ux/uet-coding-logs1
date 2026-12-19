@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-9g_8nej8\main.py", line 2, in <module>
+    print(chr(ord(k)+32))
+                  ^
+NameError: name 'k' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-olwpdi8c\main.py", line 2, in <module>
+    print(chr(ord(k)+32))
+                  ^
+NameError: name 'k' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-axkznqbe\main.py", line 2, in <module>
+    print(chr(ord(k)+32))
+                  ^
+NameError: name 'k' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-teg6x2je\main.py", line 2, in <module>
+    print(chr(ord(k)+32))
+                  ^
+NameError: name 'k' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-0ff_7ia0\main.py", line 2, in <module>
+    print(chr(ord(k)+32))
+                  ^
+NameError: name 'k' is not defined

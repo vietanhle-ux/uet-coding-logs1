@@ -1,0 +1,18 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-2ij59ex9\main.py", line 4, in <module>
+    key,value=items
+    ^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-mwar050u\main.py", line 4, in <module>
+    key,value=items
+    ^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-zmipiz4a\main.py", line 4, in <module>
+    key,value=items
+    ^^^^^^^^^
+ValueError: too many values to unpack (expected 2)

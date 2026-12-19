@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-wsf9_fb7\main.py", line 2
+    sinh_nhat=input().sep(-)
+                           ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-wf0p8vd3\main.py", line 2
+    sinh_nhat=input().sep(-)
+                           ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-r1gzs2l9\main.py", line 2
+    sinh_nhat=input().sep(-)
+                           ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-s44xgtjb\main.py", line 2
+    sinh_nhat=input().sep(-)
+                           ^
+SyntaxError: invalid syntax

@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-p0mo3__a\main.py", line 2
+    print(f'Hello {tennguoidung')
+                               ^
+SyntaxError: f-string: expecting '}'
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-0oa39nkk\main.py", line 2
+    print(f'Hello {tennguoidung')
+                               ^
+SyntaxError: f-string: expecting '}'
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-94_mewat\main.py", line 2
+    print(f'Hello {tennguoidung')
+                               ^
+SyntaxError: f-string: expecting '}'
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-j9pxipz1\main.py", line 2
+    print(f'Hello {tennguoidung')
+                               ^
+SyntaxError: f-string: expecting '}'

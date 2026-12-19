@@ -1,0 +1,44 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-lh8jab39\main.py", line 3
+    c=list(int,input().split())
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-pyc13rdf\main.py", line 3
+    c=list(int,input().split())
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-8imxkw7e\main.py", line 3
+    c=list(int,input().split())
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-00j6gnlu\main.py", line 3
+    c=list(int,input().split())
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-d_ju7o7v\main.py", line 3
+    c=list(int,input().split())
+IndentationError: unexpected indent
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-7crdt23m\main.py", line 3
+    c=list(int,input().split())
+IndentationError: unexpected indent
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-kz12757v\main.py", line 3
+    c=list(int,input().split())
+IndentationError: unexpected indent
+=== #8 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-tv1t98r6\main.py", line 3
+    c=list(int,input().split())
+IndentationError: unexpected indent
+=== #9 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-1ejfiiso\main.py", line 3
+    c=list(int,input().split())
+IndentationError: unexpected indent
+=== #10 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-kywk1c2o\main.py", line 3
+    c=list(int,input().split())
+IndentationError: unexpected indent
+=== #11 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-e6adzxwn\main.py", line 3
+    c=list(int,input().split())
+IndentationError: unexpected indent

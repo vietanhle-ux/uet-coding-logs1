@@ -1,0 +1,15 @@
+=== #1 ===
+tuple(hihi)
+tuple(haha
+=== #2 ===
+tuple(hihi)
+tuple(haha
+=== #3 ===
+tuple(hihi)
+tuple(haha
+=== #4 ===
+tuple(hihi)
+tuple(haha
+=== #5 ===
+tuple(hihi)
+tuple(haha

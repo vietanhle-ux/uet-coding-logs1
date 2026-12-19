@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-92r4sgpa\main.py", line 10
+    if list[k]=max(list):
+       ^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-0neb5o62\main.py", line 10
+    if list[k]=max(list):
+       ^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-s909dg4t\main.py", line 10
+    if list[k]=max(list):
+       ^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-p1oi4bk8\main.py", line 10
+    if list[k]=max(list):
+       ^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-yiwyebr1\main.py", line 10
+    if list[k]=max(list):
+       ^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?

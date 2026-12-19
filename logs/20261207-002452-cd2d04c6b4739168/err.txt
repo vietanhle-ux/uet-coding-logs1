@@ -1,0 +1,5 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-fh83pmuo\main.py", line 1, in <module>
+    number=list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: 'a'

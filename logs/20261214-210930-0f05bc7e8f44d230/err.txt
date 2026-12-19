@@ -1,0 +1,55 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-k5110d6c\main.py", line 3
+    for i in range(a)
+                     ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-cnfib_kh\main.py", line 3
+    for i in range(a)
+                     ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-dkqvo73x\main.py", line 3
+    for i in range(a)
+                     ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-7rlkaefd\main.py", line 3
+    for i in range(a)
+                     ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-j9bj4pi4\main.py", line 3
+    for i in range(a)
+                     ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-qhj4p3g7\main.py", line 3
+    for i in range(a)
+                     ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-3q3vrdn3\main.py", line 3
+    for i in range(a)
+                     ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-taly4jh4\main.py", line 3
+    for i in range(a)
+                     ^
+SyntaxError: expected ':'
+=== #9 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ltgy7qps\main.py", line 3
+    for i in range(a)
+                     ^
+SyntaxError: expected ':'
+=== #10 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-184z1kjq\main.py", line 3
+    for i in range(a)
+                     ^
+SyntaxError: expected ':'
+=== #11 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-trme8vlf\main.py", line 3
+    for i in range(a)
+                     ^
+SyntaxError: expected ':'

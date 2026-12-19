@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-q6c7avcn\main.py", line 4
+    print(a b)
+          ^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-i0177h7e\main.py", line 4
+    print(a b)
+          ^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-724ja_8u\main.py", line 4
+    print(a b)
+          ^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-74k4805t\main.py", line 4
+    print(a b)
+          ^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-bl1ryw7x\main.py", line 4
+    print(a b)
+          ^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

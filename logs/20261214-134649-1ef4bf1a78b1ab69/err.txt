@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-575p4sfw\main.py", line 2, in <module>
+    sinh_nhat=input().sep('-')
+              ^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'sep'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-z3imypr8\main.py", line 2, in <module>
+    sinh_nhat=input().sep('-')
+              ^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'sep'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-mqnxa0_p\main.py", line 2, in <module>
+    sinh_nhat=input().sep('-')
+              ^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'sep'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-dip6y18d\main.py", line 2, in <module>
+    sinh_nhat=input().sep('-')
+              ^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'sep'

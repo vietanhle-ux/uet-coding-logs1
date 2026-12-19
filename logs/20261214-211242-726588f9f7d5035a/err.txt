@@ -1,0 +1,55 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-n1vfzyr9\main.py", line 4
+    haha=input().split())
+                        ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-j_sdpjt9\main.py", line 4
+    haha=input().split())
+                        ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-1u19l7yu\main.py", line 4
+    haha=input().split())
+                        ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-u_cdxedc\main.py", line 4
+    haha=input().split())
+                        ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-oitutjl_\main.py", line 4
+    haha=input().split())
+                        ^
+SyntaxError: unmatched ')'
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-n5386b89\main.py", line 4
+    haha=input().split())
+                        ^
+SyntaxError: unmatched ')'
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-o02lf8w0\main.py", line 4
+    haha=input().split())
+                        ^
+SyntaxError: unmatched ')'
+=== #8 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-pd5d015s\main.py", line 4
+    haha=input().split())
+                        ^
+SyntaxError: unmatched ')'
+=== #9 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-4yqinzzq\main.py", line 4
+    haha=input().split())
+                        ^
+SyntaxError: unmatched ')'
+=== #10 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-_thibaol\main.py", line 4
+    haha=input().split())
+                        ^
+SyntaxError: unmatched ')'
+=== #11 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-3a1akow4\main.py", line 4
+    haha=input().split())
+                        ^
+SyntaxError: unmatched ')'

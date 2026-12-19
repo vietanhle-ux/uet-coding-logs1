@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-vu4_qaab\main.py", line 2
+    if a+b>c or a+c>b or b+c>a and a,b,c>0:
+                                    ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-sqd_4m2a\main.py", line 2
+    if a+b>c or a+c>b or b+c>a and a,b,c>0:
+                                    ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ac02ewpp\main.py", line 2
+    if a+b>c or a+c>b or b+c>a and a,b,c>0:
+                                    ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-5hr4t3zk\main.py", line 2
+    if a+b>c or a+c>b or b+c>a and a,b,c>0:
+                                    ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-_cbqd0bd\main.py", line 2
+    if a+b>c or a+c>b or b+c>a and a,b,c>0:
+                                    ^
+SyntaxError: invalid syntax

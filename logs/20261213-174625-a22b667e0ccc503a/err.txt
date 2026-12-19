@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-5g5akrcx\main.py", line 8, in <module>
+    max_=max(dem.value())
+             ^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'value'. Did you mean '.values' instead of '.value'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-8zdqv0l_\main.py", line 8, in <module>
+    max_=max(dem.value())
+             ^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'value'. Did you mean '.values' instead of '.value'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-tm6mhx4b\main.py", line 8, in <module>
+    max_=max(dem.value())
+             ^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'value'. Did you mean '.values' instead of '.value'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-jsi7h9t3\main.py", line 8, in <module>
+    max_=max(dem.value())
+             ^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'value'. Did you mean '.values' instead of '.value'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-xfrnlscy\main.py", line 8, in <module>
+    max_=max(dem.value())
+             ^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'value'. Did you mean '.values' instead of '.value'?

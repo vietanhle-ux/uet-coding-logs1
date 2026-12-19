@@ -1,0 +1,55 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-fqg7nni6\main.py", line 4, in <module>
+    hha=int(input())
+ValueError: invalid literal for int() with base 10: '1 2 3 4 5'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-vgx6facq\main.py", line 4, in <module>
+    hha=int(input())
+ValueError: invalid literal for int() with base 10: '5 4 3 2 1'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-93smfxtu\main.py", line 4, in <module>
+    hha=int(input())
+ValueError: invalid literal for int() with base 10: '10 5 20 15 30 25'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-rlfw_dw7\main.py", line 4, in <module>
+    hha=int(input())
+ValueError: invalid literal for int() with base 10: '9 8 7 6 5'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-d7id7jix\main.py", line 4, in <module>
+    hha=int(input())
+ValueError: invalid literal for int() with base 10: '10 20 5 40 50'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ij_78uwa\main.py", line 4, in <module>
+    hha=int(input())
+ValueError: invalid literal for int() with base 10: '4 4 4 4 4 4 4 4'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-vv6khx30\main.py", line 4, in <module>
+    hha=int(input())
+ValueError: invalid literal for int() with base 10: '1 -1 1 -1 1 -1'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-z1dxze8h\main.py", line 4, in <module>
+    hha=int(input())
+ValueError: invalid literal for int() with base 10: '2 1 3 1 4 1 5'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-1le593cl\main.py", line 4, in <module>
+    hha=int(input())
+ValueError: invalid literal for int() with base 10: '100 200 10 300'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-y32zje_w\main.py", line 4, in <module>
+    hha=int(input())
+ValueError: invalid literal for int() with base 10: '-5 -10 -3 -1 -2'
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-j46nxk5n\main.py", line 4, in <module>
+    hha=int(input())
+ValueError: invalid literal for int() with base 10: '10 10 10'

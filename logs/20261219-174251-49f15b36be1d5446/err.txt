@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-vzyh0hwp\main.py", line 4
+    print(tong:.2f)
+                ^
+SyntaxError: invalid decimal literal
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ew95wzqk\main.py", line 4
+    print(tong:.2f)
+                ^
+SyntaxError: invalid decimal literal
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-0rues6kk\main.py", line 4
+    print(tong:.2f)
+                ^
+SyntaxError: invalid decimal literal
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-rztvce4e\main.py", line 4
+    print(tong:.2f)
+                ^
+SyntaxError: invalid decimal literal

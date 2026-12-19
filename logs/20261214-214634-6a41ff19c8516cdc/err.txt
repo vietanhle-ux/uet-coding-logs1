@@ -1,0 +1,9 @@
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-32wks0qi\main.py", line 15, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-32wks0qi\main.py", line 7, in process_scores
+    tb=dem/len(data)
+       ~~~^~~~~~~~~~
+ZeroDivisionError: division by zero

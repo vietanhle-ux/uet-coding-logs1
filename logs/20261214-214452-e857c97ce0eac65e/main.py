@@ -1,0 +1,15 @@
+def process_scores(data):
+  
+  dem=0
+  list1=[]
+  for i in range(len(data)):
+    dem+=data[i][2]
+  tb=dem/len(data)
+  list1.append(tb)
+  for k in range(len(data)):
+    if data[k][2]>tb:
+      list1.append(data[k][1])
+  tup=tuple(list1)  
+return(tup)
+data = eval(input())
+print(process_scores(data))

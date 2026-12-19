@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-299j9366\main.py", line 7, in <module>
+    lister=list(dict)
+TypeError: 'type' object is not iterable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-y4r3xbhk\main.py", line 7, in <module>
+    lister=list(dict)
+TypeError: 'type' object is not iterable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-dbkro_lg\main.py", line 7, in <module>
+    lister=list(dict)
+TypeError: 'type' object is not iterable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-swvmdoc5\main.py", line 7, in <module>
+    lister=list(dict)
+TypeError: 'type' object is not iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ow_p1c84\main.py", line 7, in <module>
+    lister=list(dict)
+TypeError: 'type' object is not iterable

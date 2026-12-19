@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-v6rgb74u\main.py", line 7
+    if n[i]+n[k]==0
+                   ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-xcssg9y3\main.py", line 7
+    if n[i]+n[k]==0
+                   ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-r6_goag1\main.py", line 7
+    if n[i]+n[k]==0
+                   ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-bayonfoy\main.py", line 7
+    if n[i]+n[k]==0
+                   ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-wo8y6acm\main.py", line 7
+    if n[i]+n[k]==0
+                   ^
+SyntaxError: expected ':'

@@ -1,0 +1,30 @@
+=== #1 ===
+EMPTY
+banana 10
+EMPTY
+EMPTY
+dog 7
+EMPTY
+egg 7
+EMPTY
+=== #2 ===
+EMPTY
+EMPTY
+EMPTY
+=== #3 ===
+a 1
+EMPTY
+b 2
+EMPTY
+c 3
+EMPTY
+=== #4 ===
+
+=== #5 ===
+w 2
+EMPTY
+EMPTY
+y -1
+EMPTY
+z 0
+EMPTY

@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-c5_zrul3\main.py", line 3, in <module>
+    res=number.copy()
+        ^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'copy'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-h_8mydbs\main.py", line 3, in <module>
+    res=number.copy()
+        ^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'copy'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-alisxk8g\main.py", line 3, in <module>
+    res=number.copy()
+        ^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'copy'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-z1a4mba6\main.py", line 3, in <module>
+    res=number.copy()
+        ^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'copy'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-eka1xt9e\main.py", line 3, in <module>
+    res=number.copy()
+        ^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'copy'

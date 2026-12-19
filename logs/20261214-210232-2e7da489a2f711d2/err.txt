@@ -1,0 +1,12 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-k_l5xtm5\main.py", line 10, in <module>
+    print(f2)
+          ^^
+NameError: name 'f2' is not defined. Did you mean: 'f0'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-9gzc772z\main.py", line 10, in <module>
+    print(f2)
+          ^^
+NameError: name 'f2' is not defined. Did you mean: 'f0'?

@@ -1,0 +1,55 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-e8e1uise\main.py", line 5
+    c=map(int,input().split()
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-gnmianc5\main.py", line 5
+    c=map(int,input().split()
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-c7cy1x1x\main.py", line 5
+    c=map(int,input().split()
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-3ixnxrp7\main.py", line 5
+    c=map(int,input().split()
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-5dut3wle\main.py", line 5
+    c=map(int,input().split()
+         ^
+SyntaxError: '(' was never closed
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-w7w8feg1\main.py", line 5
+    c=map(int,input().split()
+         ^
+SyntaxError: '(' was never closed
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-4qjygpxx\main.py", line 5
+    c=map(int,input().split()
+         ^
+SyntaxError: '(' was never closed
+=== #8 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ubwna1cx\main.py", line 5
+    c=map(int,input().split()
+         ^
+SyntaxError: '(' was never closed
+=== #9 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ddc6qe6i\main.py", line 5
+    c=map(int,input().split()
+         ^
+SyntaxError: '(' was never closed
+=== #10 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-2j42ypvg\main.py", line 5
+    c=map(int,input().split()
+         ^
+SyntaxError: '(' was never closed
+=== #11 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-cg6owgg_\main.py", line 5
+    c=map(int,input().split()
+         ^
+SyntaxError: '(' was never closed

@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-l7ul7ikm\main.py", line 4, in <module>
+    key,value=ỉtems.split(':')
+              ^^^^^
+NameError: name 'ỉtems' is not defined. Did you mean: 'items'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-vml5cze9\main.py", line 4, in <module>
+    key,value=ỉtems.split(':')
+              ^^^^^
+NameError: name 'ỉtems' is not defined. Did you mean: 'items'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-skbzef0i\main.py", line 4, in <module>
+    key,value=ỉtems.split(':')
+              ^^^^^
+NameError: name 'ỉtems' is not defined. Did you mean: 'items'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-t2nbsytw\main.py", line 4, in <module>
+    key,value=ỉtems.split(':')
+              ^^^^^
+NameError: name 'ỉtems' is not defined. Did you mean: 'items'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-28rrx060\main.py", line 4, in <module>
+    key,value=ỉtems.split(':')
+              ^^^^^
+NameError: name 'ỉtems' is not defined. Did you mean: 'items'?

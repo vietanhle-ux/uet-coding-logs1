@@ -1,0 +1,55 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-mlicbh8k\main.py", line 2, in <module>
+    kkk
+NameError: name 'kkk' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-0ie5dsj2\main.py", line 2, in <module>
+    kkk
+NameError: name 'kkk' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-hxf3q28k\main.py", line 2, in <module>
+    kkk
+NameError: name 'kkk' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-djvwqsy2\main.py", line 2, in <module>
+    kkk
+NameError: name 'kkk' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-rhhyhv8z\main.py", line 2, in <module>
+    kkk
+NameError: name 'kkk' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-0o1afqat\main.py", line 2, in <module>
+    kkk
+NameError: name 'kkk' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-07mhdnm0\main.py", line 2, in <module>
+    kkk
+NameError: name 'kkk' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-qurh6d9r\main.py", line 2, in <module>
+    kkk
+NameError: name 'kkk' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-6fh1uk2a\main.py", line 2, in <module>
+    kkk
+NameError: name 'kkk' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-841rhzfw\main.py", line 2, in <module>
+    kkk
+NameError: name 'kkk' is not defined
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-7neb91m_\main.py", line 2, in <module>
+    kkk
+NameError: name 'kkk' is not defined

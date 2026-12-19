@@ -1,0 +1,18 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ts4r1f5a\main.py", line 7, in <module>
+    list.append(sorted(k, i))
+                ~~~~~~^^^^^^
+TypeError: sorted expected 1 argument, got 2
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-o8410f95\main.py", line 7, in <module>
+    list.append(sorted(k, i))
+                ~~~~~~^^^^^^
+TypeError: sorted expected 1 argument, got 2
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-6mh2l5z3\main.py", line 7, in <module>
+    list.append(sorted(k, i))
+                ~~~~~~^^^^^^
+TypeError: sorted expected 1 argument, got 2

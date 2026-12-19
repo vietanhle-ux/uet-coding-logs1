@@ -1,0 +1,12 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ep80hx77\main.py", line 3, in <module>
+    print(int(-5,8))
+          ~~~^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-7juwl2xr\main.py", line 3, in <module>
+    print(int(-5,8))
+          ~~~^^^^^^
+TypeError: int() can't convert non-string with explicit base

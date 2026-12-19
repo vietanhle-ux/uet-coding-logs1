@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-unwrgh_g\main.py", line 12
+    tup=tuple(list)  
+                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-1obsxu8e\main.py", line 12
+    tup=tuple(list)  
+                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-qysgaa24\main.py", line 12
+    tup=tuple(list)  
+                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-256_ve4_\main.py", line 12
+    tup=tuple(list)  
+                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-k4_wcjdq\main.py", line 12
+    tup=tuple(list)  
+                     ^
+IndentationError: unindent does not match any outer indentation level

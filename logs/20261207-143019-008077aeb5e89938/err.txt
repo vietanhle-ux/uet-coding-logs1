@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-zru8clia\main.py", line 5
+    for j in range(len(number2):
+                               ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-2cs0syae\main.py", line 5
+    for j in range(len(number2):
+                               ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ts9z60st\main.py", line 5
+    for j in range(len(number2):
+                               ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-kw96c8yz\main.py", line 5
+    for j in range(len(number2):
+                               ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-uk_v4wc3\main.py", line 5
+    for j in range(len(number2):
+                               ^
+SyntaxError: invalid syntax

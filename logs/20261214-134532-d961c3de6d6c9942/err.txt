@@ -1,0 +1,20 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-f6g3lwx1\main.py", line 1, in <module>
+    haha
+NameError: name 'haha' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-1kwkuv_h\main.py", line 1, in <module>
+    haha
+NameError: name 'haha' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-gfeqwusm\main.py", line 1, in <module>
+    haha
+NameError: name 'haha' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-d89ny2h2\main.py", line 1, in <module>
+    haha
+NameError: name 'haha' is not defined

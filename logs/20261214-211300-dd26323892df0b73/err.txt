@@ -1,0 +1,66 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-qmpuyji9\main.py", line 4, in <module>
+    haha=map(int,input().split())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-6fbor1vv\main.py", line 4, in <module>
+    haha=map(int,input().split())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-x8icd280\main.py", line 4, in <module>
+    haha=map(int,input().split())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-5sdkul48\main.py", line 4, in <module>
+    haha=map(int,input().split())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-_1j9ue63\main.py", line 4, in <module>
+    haha=map(int,input().split())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-riq9s3m2\main.py", line 4, in <module>
+    haha=map(int,input().split())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-cnkake45\main.py", line 4, in <module>
+    haha=map(int,input().split())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-pt3v2fdt\main.py", line 4, in <module>
+    haha=map(int,input().split())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-oia6hu0h\main.py", line 4, in <module>
+    haha=map(int,input().split())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-gb4nv6d_\main.py", line 4, in <module>
+    haha=map(int,input().split())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-6e_v3vb3\main.py", line 4, in <module>
+    haha=map(int,input().split())
+                 ~~~~~^^
+EOFError: EOF when reading a line

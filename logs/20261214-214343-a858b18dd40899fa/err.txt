@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-3ros9xau\main.py", line 8
+    list.append(tb:.2f)
+                    ^
+SyntaxError: invalid decimal literal
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-wmq3w5c5\main.py", line 8
+    list.append(tb:.2f)
+                    ^
+SyntaxError: invalid decimal literal
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-9uze6qp4\main.py", line 8
+    list.append(tb:.2f)
+                    ^
+SyntaxError: invalid decimal literal
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-joyybxku\main.py", line 8
+    list.append(tb:.2f)
+                    ^
+SyntaxError: invalid decimal literal
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-9deqyiyh\main.py", line 8
+    list.append(tb:.2f)
+                    ^
+SyntaxError: invalid decimal literal

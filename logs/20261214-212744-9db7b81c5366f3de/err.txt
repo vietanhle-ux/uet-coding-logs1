@@ -1,0 +1,66 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-_ixgxm_m\main.py", line 3, in <module>
+    c=list(map(int,input(),split()))
+                           ^^^^^
+NameError: name 'split' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-beqjnlnm\main.py", line 3, in <module>
+    c=list(map(int,input(),split()))
+                           ^^^^^
+NameError: name 'split' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-_23mbcko\main.py", line 3, in <module>
+    c=list(map(int,input(),split()))
+                           ^^^^^
+NameError: name 'split' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-patoxnyo\main.py", line 3, in <module>
+    c=list(map(int,input(),split()))
+                           ^^^^^
+NameError: name 'split' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-3b_g1inb\main.py", line 3, in <module>
+    c=list(map(int,input(),split()))
+                           ^^^^^
+NameError: name 'split' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-4b22aoew\main.py", line 3, in <module>
+    c=list(map(int,input(),split()))
+                           ^^^^^
+NameError: name 'split' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-k5d_ykzw\main.py", line 3, in <module>
+    c=list(map(int,input(),split()))
+                           ^^^^^
+NameError: name 'split' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-5o9ygb2r\main.py", line 3, in <module>
+    c=list(map(int,input(),split()))
+                           ^^^^^
+NameError: name 'split' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-upbxaqlz\main.py", line 3, in <module>
+    c=list(map(int,input(),split()))
+                           ^^^^^
+NameError: name 'split' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-en_t3kmi\main.py", line 3, in <module>
+    c=list(map(int,input(),split()))
+                           ^^^^^
+NameError: name 'split' is not defined
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-u16jhmo4\main.py", line 3, in <module>
+    c=list(map(int,input(),split()))
+                           ^^^^^
+NameError: name 'split' is not defined
