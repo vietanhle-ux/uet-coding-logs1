@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-98yl7ho5\main.py", line 20, in <module>
+    result = binary_search(numbers, 0, len(numbers) - 1, x)
+                           ^^^^^^^
+NameError: name 'numbers' is not defined. Did you forget to import 'numbers'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-8m0lrqj4\main.py", line 20, in <module>
+    result = binary_search(numbers, 0, len(numbers) - 1, x)
+                           ^^^^^^^
+NameError: name 'numbers' is not defined. Did you forget to import 'numbers'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-5uafw62o\main.py", line 20, in <module>
+    result = binary_search(numbers, 0, len(numbers) - 1, x)
+                           ^^^^^^^
+NameError: name 'numbers' is not defined. Did you forget to import 'numbers'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-y9stnh8m\main.py", line 20, in <module>
+    result = binary_search(numbers, 0, len(numbers) - 1, x)
+                           ^^^^^^^
+NameError: name 'numbers' is not defined. Did you forget to import 'numbers'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-5yd7yp7t\main.py", line 20, in <module>
+    result = binary_search(numbers, 0, len(numbers) - 1, x)
+                           ^^^^^^^
+NameError: name 'numbers' is not defined. Did you forget to import 'numbers'?

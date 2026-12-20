@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-0pigku5x\main.py", line 1, in <module>
+    a,b,c= list(map(int,input().split()))
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[[1,'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-qzwd0p88\main.py", line 1, in <module>
+    a,b,c= list(map(int,input().split()))
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[[1],'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ne9tf0ul\main.py", line 1, in <module>
+    a,b,c= list(map(int,input().split()))
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[[10,'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ne4vwz4k\main.py", line 1, in <module>
+    a,b,c= list(map(int,input().split()))
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[[1,'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-10q1t_wk\main.py", line 1, in <module>
+    a,b,c= list(map(int,input().split()))
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[[1,'

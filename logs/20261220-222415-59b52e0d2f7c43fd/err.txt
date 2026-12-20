@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-l15gj2nc\main.py", line 1, in <module>
+    a,b,c=list(input())
+    ^^^^^
+ValueError: too many values to unpack (expected 3, got 33)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-lhy2w0tf\main.py", line 1, in <module>
+    a,b,c=list(input())
+    ^^^^^
+ValueError: too many values to unpack (expected 3, got 32)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-dd0iydry\main.py", line 1, in <module>
+    a,b,c=list(input())
+    ^^^^^
+ValueError: too many values to unpack (expected 3, got 49)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-xtb4vrq4\main.py", line 1, in <module>
+    a,b,c=list(input())
+    ^^^^^
+ValueError: too many values to unpack (expected 3, got 17)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-t_gg7si7\main.py", line 1, in <module>
+    a,b,c=list(input())
+    ^^^^^
+ValueError: too many values to unpack (expected 3, got 32)

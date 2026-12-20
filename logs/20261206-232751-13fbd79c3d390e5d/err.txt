@@ -148,3 +148,28 @@ Traceback (most recent call last):
   File "C:\Users\DELL\AppData\Local\Temp\py-run-a553xq0q\main.py", line 1, in <module>
     k
 NameError: name 'k' is not defined
+=== #31 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-h198tjom\main.py", line 1, in <module>
+    k
+NameError: name 'k' is not defined
+=== #32 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-kh47w0z1\main.py", line 1, in <module>
+    k
+NameError: name 'k' is not defined
+=== #33 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-oofrrw06\main.py", line 1, in <module>
+    k
+NameError: name 'k' is not defined
+=== #34 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-6jqac5dl\main.py", line 1, in <module>
+    k
+NameError: name 'k' is not defined
+=== #35 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-cbplej7d\main.py", line 1, in <module>
+    k
+NameError: name 'k' is not defined

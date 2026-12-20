@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-u56ua6ww\main.py", line 5
+    return mid
+    ^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-64zcqqh4\main.py", line 5
+    return mid
+    ^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-q7qayq6u\main.py", line 5
+    return mid
+    ^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-qepxe8zc\main.py", line 5
+    return mid
+    ^^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-vp16l5wz\main.py", line 5
+    return mid
+    ^^^^^^^^^^
+SyntaxError: 'return' outside function

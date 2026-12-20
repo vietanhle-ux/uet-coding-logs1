@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-yskozaei\main.py", line 23
+    arr = list(map(int,input(),strip('[]').split(,)))
+                                                 ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-16hy8inh\main.py", line 23
+    arr = list(map(int,input(),strip('[]').split(,)))
+                                                 ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-kbi8e9_x\main.py", line 23
+    arr = list(map(int,input(),strip('[]').split(,)))
+                                                 ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-01jljixv\main.py", line 23
+    arr = list(map(int,input(),strip('[]').split(,)))
+                                                 ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-v6ge4ssg\main.py", line 23
+    arr = list(map(int,input(),strip('[]').split(,)))
+                                                 ^
+SyntaxError: invalid syntax

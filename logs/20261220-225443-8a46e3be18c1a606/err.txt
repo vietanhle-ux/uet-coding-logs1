@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-xhqj1jcb\main.py", line 13, in <module>
+    print(binary_search(arr,0,len(arr)-1,target))
+          ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-xhqj1jcb\main.py", line 4, in binary_search
+    if arr[mid]==target:
+       ~~~^^^^^
+TypeError: list indices must be integers or slices, not float
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-7_vuop9f\main.py", line 13, in <module>
+    print(binary_search(arr,0,len(arr)-1,target))
+          ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-7_vuop9f\main.py", line 4, in binary_search
+    if arr[mid]==target:
+       ~~~^^^^^
+TypeError: list indices must be integers or slices, not float
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-djq7_e8g\main.py", line 13, in <module>
+    print(binary_search(arr,0,len(arr)-1,target))
+          ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-djq7_e8g\main.py", line 4, in binary_search
+    if arr[mid]==target:
+       ~~~^^^^^
+TypeError: list indices must be integers or slices, not float
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-v93kzmso\main.py", line 13, in <module>
+    print(binary_search(arr,0,len(arr)-1,target))
+          ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-v93kzmso\main.py", line 4, in binary_search
+    if arr[mid]==target:
+       ~~~^^^^^
+TypeError: list indices must be integers or slices, not float
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-euhh7njd\main.py", line 13, in <module>
+    print(binary_search(arr,0,len(arr)-1,target))
+          ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-euhh7njd\main.py", line 4, in binary_search
+    if arr[mid]==target:
+       ~~~^^^^^
+TypeError: list indices must be integers or slices, not float

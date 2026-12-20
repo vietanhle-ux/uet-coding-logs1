@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-5_hfksim\main.py", line 13, in <module>
+    print(binary_search(arr,left,right,target))
+                            ^^^^
+NameError: name 'left' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-2664lsw9\main.py", line 13, in <module>
+    print(binary_search(arr,left,right,target))
+                            ^^^^
+NameError: name 'left' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-2w9t23af\main.py", line 13, in <module>
+    print(binary_search(arr,left,right,target))
+                            ^^^^
+NameError: name 'left' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-t3hi3din\main.py", line 13, in <module>
+    print(binary_search(arr,left,right,target))
+                            ^^^^
+NameError: name 'left' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-qk6y0rgp\main.py", line 13, in <module>
+    print(binary_search(arr,left,right,target))
+                            ^^^^
+NameError: name 'left' is not defined

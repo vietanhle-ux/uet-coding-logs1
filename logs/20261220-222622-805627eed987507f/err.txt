@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-d9huw6f0\main.py", line 3, in <module>
+    a=list(int(input()))
+           ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[[1, 2, 3], [5, 4], [6, 7, 8, 9]]'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-r1wxfk8p\main.py", line 3, in <module>
+    a=list(int(input()))
+           ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[[1], [2, 3], [4, 5, 6], [7, 8]]'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-nmf7m2aa\main.py", line 3, in <module>
+    a=list(int(input()))
+           ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[[10, 20], [30], [40, 50, 60], [70, 80, 90, 100]]'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-zvxzgpxf\main.py", line 3, in <module>
+    a=list(int(input()))
+           ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[[1, 2, 3, 4, 5]]'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-8j5q61t7\main.py", line 3, in <module>
+    a=list(int(input()))
+           ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[[1, 2], [], [3, 4, 5], [], [6]]'
