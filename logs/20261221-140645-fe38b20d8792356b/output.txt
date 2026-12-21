@@ -1,0 +1,144 @@
+=== #1 ===
+True
+=== #2 ===
+True
+=== #3 ===
+False
+True
+=== #4 ===
+True
+=== #5 ===
+False
+True
+=== #6 ===
+True
+=== #7 ===
+True
+=== #8 ===
+True
+=== #9 ===
+True
+=== #10 ===
+True
+=== #11 ===
+False
+True
+=== #12 ===
+False
+True
+=== #13 ===
+False
+True
+=== #14 ===
+False
+True
+=== #15 ===
+True
+=== #16 ===
+True
+=== #17 ===
+True
+=== #18 ===
+False
+True
+=== #19 ===
+True
+=== #20 ===
+False
+True
+=== #21 ===
+True
+=== #22 ===
+True
+=== #23 ===
+True
+=== #24 ===
+True
+=== #25 ===
+True
+=== #26 ===
+False
+True
+=== #27 ===
+False
+True
+=== #28 ===
+False
+True
+=== #29 ===
+False
+True
+=== #30 ===
+True
+=== #31 ===
+True
+=== #32 ===
+True
+=== #33 ===
+False
+True
+=== #34 ===
+True
+=== #35 ===
+False
+True
+=== #36 ===
+True
+=== #37 ===
+True
+=== #38 ===
+True
+=== #39 ===
+True
+=== #40 ===
+True
+=== #41 ===
+False
+True
+=== #42 ===
+False
+True
+=== #43 ===
+False
+True
+=== #44 ===
+False
+True
+=== #45 ===
+True
+=== #46 ===
+True
+=== #47 ===
+True
+=== #48 ===
+False
+True
+=== #49 ===
+True
+=== #50 ===
+False
+True
+=== #51 ===
+True
+=== #52 ===
+True
+=== #53 ===
+True
+=== #54 ===
+True
+=== #55 ===
+True
+=== #56 ===
+False
+True
+=== #57 ===
+False
+True
+=== #58 ===
+False
+True
+=== #59 ===
+False
+True
+=== #60 ===
+True

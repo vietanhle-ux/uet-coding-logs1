@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-k81irumi\main.py", line 2
+    if -2*10**18<=n<=2*10**18 and 1<=k<=10^18
+                                             ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-hengkfov\main.py", line 2
+    if -2*10**18<=n<=2*10**18 and 1<=k<=10^18
+                                             ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-2_8ga5bi\main.py", line 2
+    if -2*10**18<=n<=2*10**18 and 1<=k<=10^18
+                                             ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-kz_txevv\main.py", line 2
+    if -2*10**18<=n<=2*10**18 and 1<=k<=10^18
+                                             ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-l37jl74i\main.py", line 2
+    if -2*10**18<=n<=2*10**18 and 1<=k<=10^18
+                                             ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-zs39pfk4\main.py", line 2
+    if -2*10**18<=n<=2*10**18 and 1<=k<=10^18
+                                             ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-xnr5rjfb\main.py", line 2
+    if -2*10**18<=n<=2*10**18 and 1<=k<=10^18
+                                             ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-jtvetczk\main.py", line 2
+    if -2*10**18<=n<=2*10**18 and 1<=k<=10^18
+                                             ^
+SyntaxError: expected ':'
+=== #9 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-mat97cof\main.py", line 2
+    if -2*10**18<=n<=2*10**18 and 1<=k<=10^18
+                                             ^
+SyntaxError: expected ':'
+=== #10 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-gwxsyjk7\main.py", line 2
+    if -2*10**18<=n<=2*10**18 and 1<=k<=10^18
+                                             ^
+SyntaxError: expected ':'

@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-634rt2v5\main.py", line 4
+    n = int(input())
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-qnllxrd3\main.py", line 4
+    n = int(input())
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-irdurgqo\main.py", line 4
+    n = int(input())
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ju4eaw8t\main.py", line 4
+    n = int(input())
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-055gcirl\main.py", line 4
+    n = int(input())
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-k0b1fa_q\main.py", line 4
+    n = int(input())
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-0a9uhthd\main.py", line 4
+    n = int(input())
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #8 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-koqap_j9\main.py", line 4
+    n = int(input())
+    ^
+IndentationError: expected an indented block after function definition on line 1

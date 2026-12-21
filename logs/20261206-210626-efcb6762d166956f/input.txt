@@ -26,3 +26,17 @@ show seem
 abb bba
 === #14 ===
 ab aa
+=== #15 ===
+egg add
+=== #16 ===
+paper title
+=== #17 ===
+foo bar
+=== #18 ===
+show same
+=== #19 ===
+show seem
+=== #20 ===
+abb bba
+=== #21 ===
+ab aa

@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-yo8lq4oj\main.py", line 18
+    elif and b!=0 and c!=0:
+         ^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-y_z7q0bu\main.py", line 18
+    elif and b!=0 and c!=0:
+         ^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-b4hcwgkz\main.py", line 18
+    elif and b!=0 and c!=0:
+         ^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-eza_wz4t\main.py", line 18
+    elif and b!=0 and c!=0:
+         ^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-dqrnldie\main.py", line 18
+    elif and b!=0 and c!=0:
+         ^^^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-yvyseps9\main.py", line 18
+    elif and b!=0 and c!=0:
+         ^^^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-d1al2jk5\main.py", line 18
+    elif and b!=0 and c!=0:
+         ^^^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ss5bmofe\main.py", line 18
+    elif and b!=0 and c!=0:
+         ^^^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-wpb8fnc9\main.py", line 18
+    elif and b!=0 and c!=0:
+         ^^^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-bg6g9jif\main.py", line 18
+    elif and b!=0 and c!=0:
+         ^^^
+SyntaxError: invalid syntax

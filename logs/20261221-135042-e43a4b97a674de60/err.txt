@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-4qlzae0v\main.py", line 8
+    if denta=0:
+       ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-0avzc1j8\main.py", line 8
+    if denta=0:
+       ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-vsgc7t21\main.py", line 8
+    if denta=0:
+       ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-krxsxt4o\main.py", line 8
+    if denta=0:
+       ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-a9a_67vg\main.py", line 8
+    if denta=0:
+       ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-n6o7v6u7\main.py", line 8
+    if denta=0:
+       ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-3rwoq06e\main.py", line 8
+    if denta=0:
+       ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #8 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-dhkb_28d\main.py", line 8
+    if denta=0:
+       ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #9 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-k366si_e\main.py", line 8
+    if denta=0:
+       ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #10 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-rs4gu48m\main.py", line 8
+    if denta=0:
+       ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ind9yenh\main.py", line 4
+    if a =0 and b=0 and c=0:
+       ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-n4g1rh_b\main.py", line 4
+    if a =0 and b=0 and c=0:
+       ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-r89uwknj\main.py", line 4
+    if a =0 and b=0 and c=0:
+       ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-v6siii_u\main.py", line 4
+    if a =0 and b=0 and c=0:
+       ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-q_rmnuab\main.py", line 4
+    if a =0 and b=0 and c=0:
+       ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ofd07bpn\main.py", line 4
+    if a =0 and b=0 and c=0:
+       ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-matemvsn\main.py", line 4
+    if a =0 and b=0 and c=0:
+       ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #8 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-3y1zxj29\main.py", line 4
+    if a =0 and b=0 and c=0:
+       ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #9 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-1eoa4_14\main.py", line 4
+    if a =0 and b=0 and c=0:
+       ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #10 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-kfb8p10u\main.py", line 4
+    if a =0 and b=0 and c=0:
+       ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
